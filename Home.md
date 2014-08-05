@@ -32,3 +32,17 @@ $ R
 > source("canvasDB.R")
 > initDB()
 ```
+
+## Populate database with new variant data
+
+Step 1. create data folder and subfolders with SNPs and indels. 
+[TODO: Add to template file...]
+
+Step 2. populate database using batchImport() function
+```
+$ R
+> source("canvasDB.R")
+> batchImport("canvasdb_testdatafile.txt")
+```
+[ TODO: # check that database tables are created!]
+
