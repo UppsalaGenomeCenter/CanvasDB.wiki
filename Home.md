@@ -1,7 +1,9 @@
 ## Installation of the CanvasDB system
 
 Step 1. Download code from github
+```
 [TODO: Write github command here]
+```
 
 Step 2. Set full path to 'rootDir' in canvasDB.R
 
@@ -16,8 +18,8 @@ mysql> create database canvasdb_test_annot_hg19;
 mysql> grant all privileges on canvasdb_test_annot_hg19.* to 'user'@'localhost' identified by 'passwd';
 ```
 Step 5. Download the hg19 annotation file from github and load into local database
-[ TODO: Command for downloading hg19 annotation file from github here]
 ```
+[TODO: Command for downloading hg19 annotation file from github here]
 $ gunzip canvasdb_annot_hg19.sql.gz
 $ mysql -u 'user' -p canvasdb_test_annot_hg19 < canvasdb_annot_hg19.sql
 ```
