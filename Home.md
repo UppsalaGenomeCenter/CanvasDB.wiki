@@ -1,8 +1,6 @@
 Welcome to the CanvasDB wiki!
 
-************ Installation of the CanvasDB *****************
-
-## Set paths and create database
+## Installation of the CanvasDB
 
 1. Download code from github
 [TODO: Write github command here]
