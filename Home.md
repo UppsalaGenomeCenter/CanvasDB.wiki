@@ -1,4 +1,4 @@
-## Installation of the CanvasDB
+## Installation of the CanvasDB system
 
 Step 1. Download code from github
 [TODO: Write github command here]
