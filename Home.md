@@ -9,7 +9,9 @@ Step 2. Set path to 'rootDir' in canvasDB.R
 
 Step 3. Set paths to local ANNOVAR installation
 ```
-Open the canvasDB_config.R file in an editor and set the full paths to ANNOVAR executables (variable 'ANNOVARpath') and ANNNOVAR hg19 database (variable 'ANNOVARpathDB').  
+Open the canvasDB_config.R file in an editor and set the 
+full paths to ANNOVAR executables (variable 'ANNOVARpath') 
+and ANNNOVAR hg19 database (variable 'ANNOVARpathDB').  
 ```
 
 Step 4. Create the CanvasDB variant database and annotation database
