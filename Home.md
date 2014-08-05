@@ -52,5 +52,10 @@ Bla, bla... Assuming that files were canvasIds 1,2,3. Try this:
 > filterSNPs(c("sample1")) - Finds SNPs only present in sample1 (but not in 2 or 3)
 > filterSNPs(c("sample1","sample2")) - Finds SNPs present in sample1 and sample2 (but not in 3)
 > filterIndels(c("sample1")) - Finds indels only present in sample1 (but not in 2 or 3)
+> filterIndels(c("sample1","sample2")) - Finds indels present in sample1 and sample2 (but not in 3)                                      
+> filterRecessive()
+> filterDominant()
+etc...
+
 ```
 
