@@ -29,6 +29,8 @@ $ mysql -u 'user' -p canvasdb_test_annot_hg19 < canvasdb_annot_hg19.sql
 [TODO: Add user and database details in .my.cnf template file...]
 
 7. Create empty CanvasDB database from within R
-```$ R
+```
+$ R
 > source("canvasDB.R")
-> initDB()```
+> initDB()
+```
