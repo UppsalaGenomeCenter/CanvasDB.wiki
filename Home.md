@@ -5,9 +5,12 @@ Step 1. Download code from github
 [TODO: Write github command here]
 ```
 
-Step 2. Set full path to 'rootDir' in canvasDB.R
+Step 2. Set path to 'rootDir' in canvasDB.R
 
-Step 3. Set full paths to local ANNOVAR executables and database in file canvasDB_config.R
+Step 3. Set paths to local ANNOVAR installation
+```
+Open the canvasDB_config.R file in an editor and set the full paths to ANNOVAR executables (variable 'ANNOVARpath') and ANNNOVAR hg19 database (variable 'ANNOVARpathDB').  
+```
 
 Step 4. Create the CanvasDB variant database and annotation database
 ```
