@@ -1,5 +1,3 @@
-Welcome to the CanvasDB wiki!
-
 ## Installation of the CanvasDB
 
 Step 1. Download code from github
