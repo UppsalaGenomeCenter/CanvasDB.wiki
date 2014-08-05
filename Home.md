@@ -2,14 +2,14 @@ Welcome to the CanvasDB wiki!
 
 ## Installation of the CanvasDB
 
-1. Download code from github
+### 1. Download code from github
 [TODO: Write github command here]
 
-2. Set full path to 'rootDir' in canvasDB.R
+### 2. Set full path to 'rootDir' in canvasDB.R
 
-3. Set full path to ANNOVAR!! in canvasDB_annotate!? - TODO!! Add this step here!
+### 3. Set full path to ANNOVAR!! in canvasDB_annotate!? - TODO!! Add this step here!
 
-4. Create the CanvasDB variant database and annotation database
+### 4. Create the CanvasDB variant database and annotation database
 ```
 $ mysql -u 'user' -p
 mysql> create database canvasdb_test_hg19;
