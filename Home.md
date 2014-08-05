@@ -29,7 +29,9 @@ $ gunzip canvasdb_annot_hg19.sql.gz
 $ mysql -u 'user' -p canvasdb_test_annot_hg19 < canvasdb_annot_hg19.sql
 ```
 Step 6. Configure .my.cnf file
+```
 [TODO: Add user and database details in .my.cnf template file...]
+```
 
 Step 7. Create empty CanvasDB database from within R
 ```
