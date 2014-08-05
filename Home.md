@@ -10,10 +10,10 @@ Step 3. Set full paths to local ANNOVAR executables and database in file canvasD
 Step 4. Create the CanvasDB variant database and annotation database
 ```
 $ mysql -u 'user' -p
-mysql> create database canvasdb_hg19;
-mysql> grant all privileges on canvasdb_hg19.* to 'user'@'localhost' identified by 'passwd';
-mysql> create database canvasdb_annot_hg19;
-mysql> grant all privileges on canvasdb_annot_hg19.* to 'user'@'localhost' identified by 'passwd';
+mysql> create database canvasdb_test;
+mysql> grant all privileges on canvasdb_test.* to 'user'@'localhost' identified by 'passwd';
+mysql> create database canvasdb_test_annot_hg19;
+mysql> grant all privileges on canvasdb_test_annot_hg19.* to 'user'@'localhost' identified by 'passwd';
 ```
 Step 5. Download the hg19 annotation file from github and load into local database
 [ TODO: Command for downloading hg19 annotation file from github here]
