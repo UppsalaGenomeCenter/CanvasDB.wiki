@@ -22,7 +22,7 @@ mysql> grant all privileges on canvasdb_test.* to 'user'@'localhost' identified 
 mysql> create database canvasdb_test_annot_hg19;
 mysql> grant all privileges on canvasdb_test_annot_hg19.* to 'user'@'localhost' identified by 'passwd';
 ```
-Step 5. Download the hg19 annotation file from github and load into local database
+Step 5. Download hg19 annotation file and load into local database
 ```
 [TODO: Command for downloading hg19 annotation file from github here]
 $ gunzip canvasdb_annot_hg19.sql.gz
