@@ -129,8 +129,8 @@ usually does the trick. After successful installation, continue with:
         Database (canvas%)
 1            canvasdb_test
 2 canvasdb_test_annot_hg19
-> 
-
+> dbDisconnect(con) 
+> q()
 
 ```
 
@@ -139,8 +139,13 @@ Step 7. Create empty CanvasDB database from within R
 $ R
 > source("canvasDB.R")
 > initDB()
+> q()
 
+Using the mysql-client, check so that the expected tables were created:
 
+$ mysql -u 'user' -p
+
+```
 ## Populate database with new variant data
 
 Step 1. Download test dataset from github 
