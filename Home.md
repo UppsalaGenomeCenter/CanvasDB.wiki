@@ -13,7 +13,8 @@ and do
 or
 $ curl -O [Write github path here]/master.zip 
 $ unzip master.zip
-```
+´´´´
+
 Step 2. Set the current path to 'rootDir' in canvasDB.R
 ```
 
