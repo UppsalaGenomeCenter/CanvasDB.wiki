@@ -59,6 +59,25 @@ mysql> create database canvasdb_test;
 mysql> grant all privileges on canvasdb_test.* to 'user'@'localhost' identified by 'passwd';
 mysql> create database canvasdb_test_annot_hg19;
 mysql> grant all privileges on canvasdb_test_annot_hg19.* to 'user'@'localhost' identified by 'passwd';
+
+Check that the databases are present,
+ 
+mysql> show databases like 'canvas%';
+
+This should produce something like this: 
+
++--------------------------+
+| Database (canvas%)       |
++--------------------------+
+| canvasdb_test            |
+| canvasdb_test_annot_hg19 |
++--------------------------+
+2 rows in set (0,00 sec)
+
+Quit mysql, 
+
+mysql> exit
+
 ```
 Step 5. Download hg19 annotation file and load into local database
 ```
