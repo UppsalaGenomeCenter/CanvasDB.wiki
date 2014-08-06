@@ -103,8 +103,18 @@ $ R
 
 ## Populate database with new variant data
 
-Step 1. create data folder and subfolders with SNPs and indels. 
-[TODO: Add to template file...]
+Step 1. Download test data from github 
+```
+This step downloads SNP and indel data for chr21 from 1092 individuals from the 1000 Genomes Project, formatted in a way the can be imported into CanvasDB.  
+```
+```
+Run the following commands
+[TODO: Write github command here]
+or
+$ curl -O [Write github path here]/master.zip 
+$ unzip master.zip
+
+```
 
 Step 2. populate database using batchImport() function
 ```
