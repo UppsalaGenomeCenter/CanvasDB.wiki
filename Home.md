@@ -92,9 +92,31 @@ You can then check the imported data:
 $ mysql -u 'user' -p
 mysql> USE DATABASE canvasdb_test_annot_hg19;
 mysql> SHOW TABLES;
-mysql> SELECT *FROM `annot_score` LIMIT 0,5
++------------------------------------+
+| Tables_in_canvasdb_test_annot_hg19 |
++------------------------------------+
+| annot_score                        |
+| annot_snp137_indels                |
+| annot_snp137_indels_common         |
+| annot_snp137_single                |
+| annot_snp137_single_common         |
++------------------------------------+
+5 rows in set (0,00 sec)
 
-This should produce something like this: 
+mysql> SELECT *FROM `annot_score` LIMIT 0,5;
++----------------+------+----------+--------+------+------------+-------+
+| SNP_id         | sift | polyphen | phylop | lrt  | mut_taster | gerp  |
++----------------+------+----------+--------+------+------------+-------+
+| chr1|69091|A|C | 0.06 |     0.82 |   0.01 | 0.29 |       0.98 | -4.04 |
+| chr1|69091|A|G | 0.06 |     0.00 |   0.00 | 0.29 |       0.98 | -4.04 |
+| chr1|69091|A|T | 0.06 |     0.82 |   0.01 | 0.29 |       0.98 | -4.04 |
+| chr1|69092|T|A | 0.24 |     1.00 |   0.53 | 0.29 |       0.99 |  0.79 |
+| chr1|69092|T|C | 0.24 |     1.00 |   0.15 | 0.29 |       0.98 |  0.79 |
++----------------+------+----------+--------+------+------------+-------+
+5 rows in set (0,04 sec)
+
+mysql> quit
+
 
 ```
 Step 6. Configure .my.cnf file and test RMySQL-package. 
