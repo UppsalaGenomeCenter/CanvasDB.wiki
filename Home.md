@@ -124,8 +124,13 @@ You need to install RMySQL. Please refer to the R-manual for this, but for me,
 usually does the trick. After successful installation, continue with:
 
 > drv <- dbDriver("MySQL") 
-> con  <- dbConnect(drv, default.file = ".my.cnf", group = "canvasdb_test")
-> dbGetQuery(con,"SHOW DATABASES;")
+> con  <- dbConnect(drv, default.file = "/Volumes/Data/canvasdb/.my.cnf", group = "canvasdb_test")
+> dbGetQuery(con,"SHOW DATABASES LIKE 'canvas%';")
+        Database (canvas%)
+1            canvasdb_test
+2 canvasdb_test_annot_hg19
+> 
+
 
 ```
 
