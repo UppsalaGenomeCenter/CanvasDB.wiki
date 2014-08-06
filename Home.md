@@ -52,6 +52,8 @@ ANNOVARpathDB <- "/Volumes/Data/tools/annovar/humandb/"
 
 Step 4. Create the CanvasDB variant database and annotation database
 ```
+This step creates databases called 'canvasdb_test' & 'canvasdb_test_annot_hg19' and sets permissions for the user to connect and modify these databases. The 'canvasdb_test_annot_hg19' database will contain annotations and can be used by multiple databases containing variation data. The user ('user') must have administrative privileges for the mysql-server.   
+
 $ mysql -u 'user' -p
 mysql> create database canvasdb_test;
 mysql> grant all privileges on canvasdb_test.* to 'user'@'localhost' identified by 'passwd';
