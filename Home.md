@@ -122,7 +122,6 @@ This step downloads the annotation file '1000g_samples_chr21.txt' which contains
 in a way the can be imported into CanvasDB.  
 ```
 ```
-Run the following commands
 $ cd /Volumes/Data/canvasDB/
 [TODO: Write github command here]
 or
@@ -133,11 +132,13 @@ $ unzip master.zip
 
 Step 3. Populate database using batchImport() function
 ```
+This step loads all the test data into the new installation of CanvasDB.  
+```
+```
 $ R
 > source("canvasDB.R")
-> batchImport("canvasdb_testdatafile.txt")
+> batchImport("1000g_samples_chr21.txt")
 ```
-[ TODO: # check that database tables are created!]
 
 ## Filter candidate SNPs and indels
 Bla, bla... Assuming that files were canvasIds 1,2,3. Try this:
