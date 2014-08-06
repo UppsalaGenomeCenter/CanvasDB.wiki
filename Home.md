@@ -87,6 +87,8 @@ Step 5. Download hg19 annotation file and load into local database
 $ gunzip canvasdb_annot_hg19.sql.gz
 $ mysql -u 'user' -p canvasdb_test_annot_hg19 < canvasdb_annot_hg19.sql
 
+Note that this is a substantial amount of data, and the import times may require around 1h.
+
 You can then check the imported data: 
 
 $ mysql -u 'user' -p
