@@ -30,7 +30,7 @@ $ mysql -u 'user' -p canvasdb_test_annot_hg19 < canvasdb_annot_hg19.sql
 ```
 Step 6. Configure .my.cnf file
 ```
-[TODO: Add user and database details in .my.cnf template file...]
+Open .my.cnf file in editor and write MySQL user name and password.
 ```
 
 Step 7. Create empty CanvasDB database from within R
