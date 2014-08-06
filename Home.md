@@ -1,12 +1,23 @@
 ## Installation of the CanvasDB system
+Step 0. Create a directory on your local computer
+```
+On my computer, I'm using "/Volumes/Data/canvasDB/"
+```
 
 Step 1. Download code from github
 ```
+Go to the directory you have created in step 0 
+$ cd /Volumes/Data/canvasDB/
+and do 
 [TODO: Write github command here]
+or
+$ curl -O [Write github path here]/master.zip 
+$ unzip master.zip
+```
+Step 2. Set the current path to 'rootDir' in canvasDB.R
 ```
 
-Step 2. Set path to 'rootDir' in canvasDB.R
-
+´´´
 Step 3. Set paths to local ANNOVAR installation
 ```
 Open the canvasDB_config.R file in an editor and set the 
