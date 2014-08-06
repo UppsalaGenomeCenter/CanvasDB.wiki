@@ -141,9 +141,22 @@ $ R
 > initDB()
 > q()
 
-Using the mysql-client, check so that the expected tables were created:
+Using the mysql-client, check so that the 4 expected tables were created:
 
 $ mysql -u 'user' -p
+mysql> use canvasdb_test;
+mysql> show tables;
++-------------------------+
+| Tables_in_canvasdb_test |
++-------------------------+
+| indel_summary           |
+| runs                    |
+| samples                 |
+| snp_summary             |
++-------------------------+
+4 rows in set (0,00 sec)
+mysql> quit
+
 
 ```
 ## Populate database with new variant data
