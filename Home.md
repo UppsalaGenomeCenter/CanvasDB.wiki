@@ -13,10 +13,18 @@ and do
 or
 $ curl -O [Write github path here]/master.zip 
 $ unzip master.zip
-´´´´
+
+´´´
 
 Step 2. Set the current path to 'rootDir' in canvasDB.R
 ```
+Use any text editor for this, and change the line 
+
+> rootDir <- "/Users/adame789/Desktop/canvasDB/" # Path to this directory, where R code is located> 
+to
+> rootDir <- "/Volumes/Data/canvasDB/" # Path to this directory, where R code is located> 
+
+
 
 ´´´
 Step 3. Set paths to local ANNOVAR installation
