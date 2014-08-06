@@ -53,16 +53,14 @@ ANNOVARpathDB <- "/Volumes/Data/tools/annovar/humandb/"
 Step 4. Create the CanvasDB variant database and annotation database
 ```
 This step creates databases called 'canvasdb_test' & 'canvasdb_test_annot_hg19' 
-and sets permissions for the user to connect and modify these databases. 
-The 'canvasdb_test_annot_hg19' database will contain annotations and can be used 
-by multiple databases containing variation data. The user ('user') must have 
-administrative privileges (including grant-privileges) for the mysql-server.   
+The annotation database ('canvasdb_test_annot_hg19') will contain general annotations 
+and can be used by multiple databases containing variation data. 
+
+The user ('user') must have administrative privileges for the mysql-server.   
 
 $ mysql -u 'user' -p
 mysql> create database canvasdb_test;
-mysql> grant all privileges on canvasdb_test.* to 'user'@'localhost' identified by 'passwd';
 mysql> create database canvasdb_test_annot_hg19;
-mysql> grant all privileges on canvasdb_test_annot_hg19.* to 'user'@'localhost' identified by 'passwd';
 
 Check that the databases are present,
  
@@ -88,10 +86,47 @@ Step 5. Download hg19 annotation file and load into local database
 [TODO: Command for downloading hg19 annotation file from github here]
 $ gunzip canvasdb_annot_hg19.sql.gz
 $ mysql -u 'user' -p canvasdb_test_annot_hg19 < canvasdb_annot_hg19.sql
+
+You can then check the imported data: 
+
+$ mysql -u 'user' -p
+mysql> USE DATABASE canvasdb_test_annot_hg19;
+mysql> SHOW TABLES;
+mysql> SELECT *FROM `annot_score` LIMIT 0,5
+
+This should produce something like this: 
+
 ```
-Step 6. Configure .my.cnf file
+Step 6. Configure .my.cnf file and test RMySQL-package. 
 ```
-Open .my.cnf file in editor and write MySQL user name and password.
+In the directory where you downloaded the canvasDB-files, there should be a file called '.my.cnf'. 
+This file is used by the R-scripts to access login-information to the canvas-databases. 
+
+The user/password used in this step need not be the same user as the one that created the databases in Step 4, but will need to have read/write permissions on the mysql-databases created in that step. 
+
+Open .my.cnf file in a text editor and modify the MySQL user name and password.
+
+Start R and make sure that the needed R-packages are installed. Type the following: 
+
+$ R
+> require("RMySQL")
+
+If this doesn't produce something like: 
+
+Loading required package: RMySQL
+Loading required package: DBI
+> 
+
+You need to install RMySQL. Please refer to the R-manual for this, but for me, 
+
+>install.packages("RMySQL") 
+
+usually does the trick. After successful installation, continue with:
+
+> drv <- dbDriver("MySQL") 
+> con  <- dbConnect(drv, default.file = ".my.cnf", group = "canvasdb_test")
+> dbGetQuery(con,"SHOW DATABASES;")
+
 ```
 
 Step 7. Create empty CanvasDB database from within R
@@ -99,7 +134,7 @@ Step 7. Create empty CanvasDB database from within R
 $ R
 > source("canvasDB.R")
 > initDB()
-```
+
 
 ## Populate database with new variant data
 
