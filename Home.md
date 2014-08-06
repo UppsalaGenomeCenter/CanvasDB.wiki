@@ -1,7 +1,8 @@
 ## Installation of the CanvasDB system
 Step 0. Create a directory on your local computer
 ```
-On my computer, I'm using "/Volumes/Data/canvasDB/"
+On my computer, I'm using '/Volumes/Data/canvasDB/'
+
 ```
 
 Step 1. Download code from github
@@ -14,24 +15,39 @@ or
 $ curl -O [Write github path here]/master.zip 
 $ unzip master.zip
 
-´´´
+```
 
 Step 2. Set the current path to 'rootDir' in canvasDB.R
 ```
 Use any text editor for this, and change the line 
 
-> rootDir <- "/Users/adame789/Desktop/canvasDB/" # Path to this directory, where R code is located> 
+rootDir <- "/Users/adame789/Desktop/canvasDB/" # Path to this directory, where R code is located 
+
 to
-> rootDir <- "/Volumes/Data/canvasDB/" # Path to this directory, where R code is located> 
 
+> rootDir <- "/Volumes/Data/canvasDB/" # Path to this directory, where R code is located  
 
+```
 
-´´´
 Step 3. Set paths to local ANNOVAR installation
 ```
+On my computer, ANNOVAR is installed under /Volumes/Data/tools/annovar/
+
 Open the canvasDB_config.R file in an editor and set the 
 full paths to ANNOVAR executables (variable 'ANNOVARpath') 
 and ANNNOVAR hg19 database (variable 'ANNOVARpathDB').  
+
+In my case, I'm changing the 
+ANNOVARpath <- "/opt/annovar/annotate_variation.pl" 
+to 
+ANNOVARpath <- "/Volumes/Data/tools/annovar/annotate_variation.pl" 
+
+and
+      
+ANNOVARpathDB <- "/opt/annovar/humandb/" 
+to
+ANNOVARpathDB <- "/Volumes/Data/tools/annovar/humandb/" 
+
 ```
 
 Step 4. Create the CanvasDB variant database and annotation database
