@@ -105,7 +105,7 @@ mysql> SHOW TABLES;
 +------------------------------------+
 5 rows in set (0,00 sec)
 
-mysql> SELECT *FROM `annot_score` LIMIT 0,5;
+mysql> SELECT * FROM `annot_score` LIMIT 0,5;
 +----------------+------+----------+--------+------+------------+-------+
 | SNP_id         | sift | polyphen | phylop | lrt  | mut_taster | gerp  |
 +----------------+------+----------+--------+------+------------+-------+
