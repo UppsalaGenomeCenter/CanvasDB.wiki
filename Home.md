@@ -2,20 +2,16 @@
 
 Step 1. Download code from github 
 ```
-
 $ git clone https://github.com/UppsalaGenomeCenter/CanvasDB.git
 $ cd CanvasDB 
-
 ```
 
 Step 2. Set the current path to 'rootDir' in canvasDB.R
 ```
-
 Use any text editor for this, and change the line 
 rootDir <- "/Volumes/Data/canvasDB/" # Path to this directory, where R code is located  
 
 to the directory where the current working directory (i.e. where code is located). 
-
 ```
 
 Step 3. Set paths to local ANNOVAR installation
