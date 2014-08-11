@@ -177,8 +177,8 @@ $ tar xzf testdata_1000G.tar.gz
 Step 2. Download [meta data file](https://export.uppmax.uu.se/b2010015/canvasDB/1000g_samples_chr21.txt) for test samples
 ```
 The annotation file '1000g_samples_chr21.txt' contains meta information about the 
-1000 genomes test data and paths to variant data files. in a way the can be imported 
-into CanvasDB.  
+1000 genomes test data and paths to variant data files. in a way the can be 
+imported into CanvasDB.  
 ```
 
 Step 3. Populate database using batchImport() function
