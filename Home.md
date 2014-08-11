@@ -171,26 +171,14 @@ The above link contains SNP and indel data for chr21 from 1092 individuals from
 the 1000 Genomes Project, formatted in a way the can be imported into CanvasDB.  
 ```
 ```
-$ cd /Volumes/Data/canvasDB/
-[TODO: Write github command here]
-or
-$ curl -O [Write github path here]/master.zip 
-$ unzip master.zip
-
+$ tar xzf testdata_1000G.tar.gz
 ```
 
-Step 2. Download meta data file for test samples
+Step 2. Download [meta data file](https://export.uppmax.uu.se/b2010015/canvasDB/1000g_samples_chr21.txt) for test samples
 ```
-This step downloads the annotation file '1000g_samples_chr21.txt' which contains meta information about the 1000 genomes test data and paths to variant data files. 
-in a way the can be imported into CanvasDB.  
-```
-```
-$ cd /Volumes/Data/canvasDB/
-[TODO: Write github command here]
-or
-$ curl -O [Write github path here]/master.zip 
-$ unzip master.zip
-
+The annotation file '1000g_samples_chr21.txt' contains meta information about the 
+1000 genomes test data and paths to variant data files. in a way the can be imported 
+into CanvasDB.  
 ```
 
 Step 3. Populate database using batchImport() function
