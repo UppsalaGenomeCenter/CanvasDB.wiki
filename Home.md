@@ -195,11 +195,18 @@ $ R
 The test data samples for chr21 are named '1000G_1' to '1000G_1092'. Below are
 some examples of filterings that can be performed on this test data:
  
-> snps <- filterSNPs(c("1000G_2")) # Finds amino acid changing SNPs present only in '1000g_2' 
+> snps <- filterSNPs(c("1000G_2")) # Finds amino acid changing SNPs present only in '1000G_2' 
 Total time for filtering: 0.635s
 > snps
   sample_name             SNP_id         class   chr      pos ref alt    snp137  gene heterozygous sift polyphen phylop  lrt mut_taster  gerp coverage ref_counts ref_starts alt_counts alt_starts                                                                            details
 1     1000G_2 chr21|40568528|T|C nonsynonymous chr21 40568528   T   C rs2234548 BRWD1            0 0.16        1   0.71 0.99       0.02 -0.08        0          0          0          0          0 BRWD1:NM_018963:exon41:c.A6467G:p.K2156R,BRWD1:NM_033656:exon41:c.A6467G:p.K2156R,
+
+> snps <- filterSNPs(c("1000G_1","1000G_2","1000G_3","1000G_4","1000G_5"), minIn=1) # Finds amino acid changing SNPs present in at least one of the samples '1000G_1' to '1000G_5', but not in any other samples 
+Total time for filtering: 2.059s
+> snps
+  sample_name             SNP_id         class   chr      pos ref alt      snp137   gene heterozygous sift polyphen phylop  lrt mut_taster  gerp coverage ref_counts ref_starts alt_counts alt_starts                                                                            details
+2     1000G_3 chr21|33651170|C|A nonsynonymous chr21 33651170   C   A rs181198941 MIS18A            0 0.97     0.88   0.99 0.39       0.02  2.46        0          0          0          0          0                                             MIS18A:NM_018944:exon1:c.G156T:p.W52C,
+1     1000G_2 chr21|40568528|T|C nonsynonymous chr21 40568528   T   C   rs2234548  BRWD1            0 0.16        1   0.71 0.99       0.02 -0.08        0          0          0          0          0 BRWD1:NM_018963:exon41:c.A6467G:p.K2156R,BRWD1:NM_033656:exon41:c.A6467G:p.K2156R,
 
 
 > filterSNPs(c("sample1","sample2")) - Finds SNPs present in sample1 and sample2 (but not in 3)
