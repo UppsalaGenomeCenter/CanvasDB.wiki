@@ -64,7 +64,7 @@ Step 5. Download [hg19 annotation file](https://export.uppmax.uu.se/b2010015/can
 $ gunzip canvasdb_annot_hg19.sql.gz
 $ mysql -u 'user' -p canvasdb_test_annot_hg19 < canvasdb_annot_hg19.sql
 
-Note that this is a substantial amount of data, and the import times may require around 1h.
+Note that this is a substantial amount of data, and the import can take around 1h.
 
 You can then check the imported data: 
 
