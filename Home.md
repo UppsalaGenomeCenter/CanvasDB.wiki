@@ -100,10 +100,13 @@ mysql> quit
 ```
 Step 6. Configure .my.cnf file and test RMySQL-package. 
 ```
-In the directory where you downloaded the canvasDB-files, there should be a file called '.my.cnf'. 
-This file is used by the R-scripts to access login-information to the canvas-databases. 
+In the directory where you downloaded the canvasDB-files, there should be a file 
+called '.my.cnf'. This file is used by the R-scripts to access login-information 
+to the canvas-databases. 
 
-The user/password used in this step need not be the same user as the one that created the databases in Step 4, but will need to have read/write permissions on the mysql-databases created in that step. 
+The user/password used in this step need not be the same user as the one that 
+created the databases in Step 4, but will need to have read/write permissions on 
+the mysql-databases created in that step. 
 
 Open .my.cnf file in a text editor and modify the MySQL user name and password.
 
