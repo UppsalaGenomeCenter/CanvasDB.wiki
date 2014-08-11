@@ -165,9 +165,10 @@ mysql> quit
 ```
 ## Populate database with new variant data
 
-Step 1. Download test dataset from github 
+Step 1. Download a [test dataset](https://export.uppmax.uu.se/b2010015/canvasDB/testdata_1000G.tar.gz) containing chr21 from the 1000Genomes project 
 ```
-This step downloads SNP and indel data for chr21 from 1092 individuals from the 1000 Genomes Project, formatted in a way the can be imported into CanvasDB.  
+The above link contains SNP and indel data for chr21 from 1092 individuals from 
+the 1000 Genomes Project, formatted in a way the can be imported into CanvasDB.  
 ```
 ```
 $ cd /Volumes/Data/canvasDB/
