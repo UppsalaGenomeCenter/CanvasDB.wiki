@@ -31,8 +31,8 @@ ANNOVARpath <- "/Volumes/Data/tools/annovar/annotate_variation.pl"
 Step 4. Create the CanvasDB variant database and annotation database
 ```
 This step creates databases called 'canvasdb_test' & 'canvasdb_test_annot_hg19' 
-The annotation database ('canvasdb_test_annot_hg19') will contain general annotations 
-and can be used by multiple databases containing variation data. 
+The annotation database ('canvasdb_test_annot_hg19') will contain general 
+annotations and can be used by multiple databases containing variation data. 
 
 The user ('user') must have administrative privileges for the mysql-server.   
 
