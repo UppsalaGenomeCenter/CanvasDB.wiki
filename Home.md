@@ -183,9 +183,8 @@ imported into CanvasDB.
 
 Step 3. Populate database using batchImport() function
 ```
-This step loads all the test data into the new installation of CanvasDB.  
-```
-```
+The commands below loads all the test data into the new installation of CanvasDB:  
+
 $ R
 > source("canvasDB.R")
 > batchImport("1000g_samples_chr21.txt")
