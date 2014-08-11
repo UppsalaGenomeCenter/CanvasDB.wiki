@@ -18,11 +18,10 @@ Step 3. Set paths to local ANNOVAR installation
 ```
 On my computer, ANNOVAR is installed under /Volumes/Data/tools/annovar/
 
-Open the canvasDB_config.R file in an editor and set the 
-full paths to ANNOVAR executables (variable 'ANNOVARpath') 
-and ANNNOVAR hg19 database (variable 'ANNOVARpathDB').  
+Open the canvasDB_config.R file in an editor and set the full paths 
+to ANNOVAR executables (variable 'ANNOVARpath') and ANNNOVAR hg19 
+database (variable 'ANNOVARpathDB'). This means changing the two lines
 
-This means changing the two lines
 ANNOVARpath <- "/opt/annovar/annotate_variation.pl" 
 and 
 ANNOVARpath <- "/Volumes/Data/tools/annovar/annotate_variation.pl" 
