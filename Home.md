@@ -9,7 +9,7 @@ $ cd CanvasDB
 Step 2. Set the current path to 'rootDir' in canvasDB.R
 ```
 Use any text editor for this. Change the following line to the path 
-to the current working directory (i.e. where the code is located)
+to the current working directory (i.e. where the code is located):
 
 rootDir <- "/Volumes/Data/canvasDB/" # Path to this directory, where R code is located  
 ```
@@ -20,7 +20,7 @@ On my computer, ANNOVAR is installed under /Volumes/Data/tools/annovar/
 
 Open the canvasDB_config.R file in an editor and set the full paths 
 to ANNOVAR executables (variable 'ANNOVARpath') and ANNNOVAR hg19 
-database (variable 'ANNOVARpathDB'). This means changing the two lines
+database (variable 'ANNOVARpathDB'). This means changing the two lines:
 
 ANNOVARpath <- "/opt/annovar/annotate_variation.pl" 
 and 
