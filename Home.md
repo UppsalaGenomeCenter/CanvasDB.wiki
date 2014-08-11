@@ -61,7 +61,8 @@ mysql> exit
 ```
 Step 5. Download hg19 annotation file and load into local database
 ```
-[TODO: Command for downloading hg19 annotation file from github here]
+and the example SAM file [example.tar.gz](https://export.uppmax.uu.se/b2010015/files/insider/example.tar.gz).
+Download the hg19 annotation file [canvasdb_annot_hg19.sql.gz](https://export.uppmax.uu.se/b2010015/canvasDB/canvasdb_annot_hg19.sql.gz).
 $ gunzip canvasdb_annot_hg19.sql.gz
 $ mysql -u 'user' -p canvasdb_test_annot_hg19 < canvasdb_annot_hg19.sql
 
