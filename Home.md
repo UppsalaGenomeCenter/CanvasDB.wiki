@@ -195,14 +195,14 @@ $ R
 The test data samples for chr21 are named '1000G_1' to '1000G_1092'. Below are
 some examples of filtering analyses that can be performed on this test data:
 
-**# Task1: find amino acid changing SNPs present only in '1000G_2'**
+# Task1: find amino acid changing SNPs present only in '1000G_2'**
 > snps <- filterSNPs(c("1000G_2")) 
 Total time for filtering: 0.635s
 > snps
   sample_name             SNP_id         class   chr      pos ref alt    snp137  gene heterozygous sift polyphen phylop  lrt mut_taster  gerp coverage ref_counts ref_starts alt_counts alt_starts                                                                            details
 1     1000G_2 chr21|40568528|T|C nonsynonymous chr21 40568528   T   C rs2234548 BRWD1            0 0.16        1   0.71 0.99       0.02 -0.08        0          0          0          0          0 BRWD1:NM_018963:exon41:c.A6467G:p.K2156R,BRWD1:NM_033656:exon41:c.A6467G:p.K2156R,
 
-**# Task2: Find amino acid changing SNPs present in at least one of the samples '1000G_1' to '1000G_5', but not in any other samples **
+# Task2: Find amino acid changing SNPs present in at least one of the samples '1000G_1' to '1000G_5', but not in any other samples **
 > snps <- filterSNPs(c("1000G_1","1000G_2","1000G_3","1000G_4","1000G_5"), minIn=1) 
 Total time for filtering: 2.059s
 > snps
@@ -210,7 +210,7 @@ Total time for filtering: 2.059s
 2     1000G_3 chr21|33651170|C|A nonsynonymous chr21 33651170   C   A rs181198941 MIS18A            0 0.97     0.88   0.99 0.39       0.02  2.46        0          0          0          0          0                                             MIS18A:NM_018944:exon1:c.G156T:p.W52C,
 1     1000G_2 chr21|40568528|T|C nonsynonymous chr21 40568528   T   C   rs2234548  BRWD1            0 0.16        1   0.71 0.99       0.02 -0.08        0          0          0          0          0 BRWD1:NM_018963:exon41:c.A6467G:p.K2156R,BRWD1:NM_033656:exon41:c.A6467G:p.K2156R,
 
-**# Task3: Find amino acid changing SNPs present in at least one of the samples '1000G_1' to '1000G_5', and at most 2 of the other samples in the database **
+# Task3: Find amino acid changing SNPs present in at least one of the samples '1000G_1' to '1000G_5', and at most 2 of the other samples in the database **
 > snps <- filterSNPs(c("1000G_1","1000G_2","1000G_3","1000G_4","1000G_5"), minIn=1, maxOthers=2)
 Total time for filtering: 0.931s
 > snps
