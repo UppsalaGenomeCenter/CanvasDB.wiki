@@ -210,13 +210,28 @@ Total time for filtering: 2.059s
 2     1000G_3 chr21|33651170|C|A nonsynonymous chr21 33651170   C   A rs181198941 MIS18A            0 0.97     0.88   0.99 0.39       0.02  2.46        0          0          0          0          0                                             MIS18A:NM_018944:exon1:c.G156T:p.W52C,
 1     1000G_2 chr21|40568528|T|C nonsynonymous chr21 40568528   T   C   rs2234548  BRWD1            0 0.16        1   0.71 0.99       0.02 -0.08        0          0          0          0          0 BRWD1:NM_018963:exon41:c.A6467G:p.K2156R,BRWD1:NM_033656:exon41:c.A6467G:p.K2156R,
 
-
-> filterSNPs(c("sample1","sample2")) - Finds SNPs present in sample1 and sample2 (but not in 3)
-> filterIndels(c("sample1")) - Finds indels only present in sample1 (but not in 2 or 3)
-> filterIndels(c("sample1","sample2")) - Finds indels present in sample1 and sample2 (but not in 3)                                      
-> filterRecessive()
-> filterDominant()
-etc...
+# Task3: Find amino acid changing SNPs present in at least one of the samples '1000G_1' to '1000G_5', and at most 2 of the other samples in the database 
+> snps <- filterSNPs(c("1000G_1","1000G_2","1000G_3","1000G_4","1000G_5"), minIn=1, maxOthers=2)
+Total time for filtering: 0.931s
+> snps
+   sample_name             SNP_id         class   chr      pos ref alt      snp137      gene heterozygous sift polyphen phylop  lrt mut_taster  gerp coverage ref_counts ref_starts alt_counts alt_starts                                                                            details
+2      1000G_1 chr21|30698953|T|G nonsynonymous chr21 30698953   T   G  rs61735774     BACH1            0 0.98     0.55      1    1        0.9  3.99        0          0          0          0          0       BACH1:NM_206866:exon3:c.T808G:p.C270G,BACH1:NM_001186:exon3:c.T808G:p.C270G,
+3     1000G_32 chr21|30698953|T|G nonsynonymous chr21 30698953   T   G  rs61735774     BACH1            0 0.98     0.55      1    1        0.9  3.99        0          0          0          0          0       BACH1:NM_206866:exon3:c.T808G:p.C270G,BACH1:NM_001186:exon3:c.T808G:p.C270G,
+4     1000G_45 chr21|30698953|T|G nonsynonymous chr21 30698953   T   G  rs61735774     BACH1            0 0.98     0.55      1    1        0.9  3.99        0          0          0          0          0       BACH1:NM_206866:exon3:c.T808G:p.C270G,BACH1:NM_001186:exon3:c.T808G:p.C270G,
+7      1000G_3 chr21|33651170|C|A nonsynonymous chr21 33651170   C   A rs181198941    MIS18A            0 0.97     0.88   0.99 0.39       0.02  2.46        0          0          0          0          0                                             MIS18A:NM_018944:exon1:c.G156T:p.W52C,
+8      1000G_3 chr21|34950728|G|A nonsynonymous chr21 34950728   G   A rs141237312    DONSON            0    1     0.97   0.01 0.99          0   5.2        0          0          0          0          0                                          DONSON:NM_017613:exon10:c.C1586T:p.T529I,
+9    1000G_919 chr21|34950728|G|A nonsynonymous chr21 34950728   G   A rs141237312    DONSON            0    1     0.97   0.01 0.99          0   5.2        0          0          0          0          0                                          DONSON:NM_017613:exon10:c.C1586T:p.T529I,
+10  1000G_1046 chr21|34950728|G|A nonsynonymous chr21 34950728   G   A rs141237312    DONSON            0    1     0.97   0.01 0.99          0   5.2        0          0          0          0          0                                          DONSON:NM_017613:exon10:c.C1586T:p.T529I,
+11     1000G_2 chr21|40568528|T|C nonsynonymous chr21 40568528   T   C   rs2234548     BRWD1            0 0.16        1   0.71 0.99       0.02 -0.08        0          0          0          0          0 BRWD1:NM_018963:exon41:c.A6467G:p.K2156R,BRWD1:NM_033656:exon41:c.A6467G:p.K2156R,
+12     1000G_2 chr21|43327167|T|G nonsynonymous chr21 43327167   T   G rs138967523     C2CD2            0    1        1      1    1          1  4.53        0          0          0          0          0     C2CD2:NM_199050:exon9:c.A787C:p.T263P,C2CD2:NM_015500:exon10:c.A1252C:p.T418P,
+13   1000G_430 chr21|43327167|T|G nonsynonymous chr21 43327167   T   G rs138967523     C2CD2            0    1        1      1    1          1  4.53        0          0          0          0          0     C2CD2:NM_199050:exon9:c.A787C:p.T263P,C2CD2:NM_015500:exon10:c.A1252C:p.T418P,
+14  1000G_1008 chr21|43327167|T|G nonsynonymous chr21 43327167   T   G rs138967523     C2CD2            0    1        1      1    1          1  4.53        0          0          0          0          0     C2CD2:NM_199050:exon9:c.A787C:p.T263P,C2CD2:NM_015500:exon10:c.A1252C:p.T418P,
+1      1000G_1 chr21|45941804|G|A      stopgain chr21 45941804   G   A rs201663789    TSPEAR            0 0.81     0.89    0.7    1          1  1.96        0          0          0          0          0                                           TSPEAR:NM_144991:exon9:c.C1528T:p.R510X,
+5      1000G_4 chr21|45941804|G|A      stopgain chr21 45941804   G   A rs201663789    TSPEAR            0 0.81     0.89    0.7    1          1  1.96        0          0          0          0          0                                           TSPEAR:NM_144991:exon9:c.C1528T:p.R510X,
+6     1000G_16 chr21|45941804|G|A      stopgain chr21 45941804   G   A rs201663789    TSPEAR            0 0.81     0.89    0.7    1          1  1.96        0          0          0          0          0                                           TSPEAR:NM_144991:exon9:c.C1528T:p.R510X,
+15     1000G_5 chr21|46047920|C|T nonsynonymous chr21 46047920   C   T rs113691502 KRTAP10-9            0 0.86     0.94      1 0.95       0.73  0.06        0          0          0          0          0                                         KRTAP10-9:NM_198690:exon1:c.C832T:p.R278C,
+16   1000G_163 chr21|46047920|C|T nonsynonymous chr21 46047920   C   T rs113691502 KRTAP10-9            0 0.86     0.94      1 0.95       0.73  0.06        0          0          0          0          0                                         KRTAP10-9:NM_198690:exon1:c.C832T:p.R278C,
+17   1000G_227 chr21|46047920|C|T nonsynonymous chr21 46047920   C   T rs113691502 KRTAP10-9            0 0.86     0.94      1 0.95       0.73  0.06        0          0          0          0          0                                         KRTAP10-9:NM_198690:exon1:c.C832T:p.R278C,
 
 ```
 
