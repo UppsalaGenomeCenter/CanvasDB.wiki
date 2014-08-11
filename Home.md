@@ -59,10 +59,7 @@ Quit mysql,
 mysql> exit
 
 ```
-Step 5. Download hg19 annotation file and load into local database
-```
-Download the hg19 annotation file
-``` [canvasdb_annot_hg19.sql.gz](https://export.uppmax.uu.se/b2010015/canvasDB/canvasdb_annot_hg19.sql.gz).
+Step 5. Download [hg19 annotation file](https://export.uppmax.uu.se/b2010015/canvasDB/canvasdb_annot_hg19.sql.gz) and load into local database
 ```
 $ gunzip canvasdb_annot_hg19.sql.gz
 $ mysql -u 'user' -p canvasdb_test_annot_hg19 < canvasdb_annot_hg19.sql
