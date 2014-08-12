@@ -1,5 +1,3 @@
-This section describes how to download and install CanvasDB on your local computer. Make sure that [MySQL](http://www.mysql.com/), [R](http://www.r-project.org/) and [ANNOVAR](http://www.openbioinformatics.org/annovar/) are running on your computer before starting the installation.  
-
 ## Installation of the CanvasDB system
 
 This section describes how to download and install CanvasDB on your local computer. Make sure that [MySQL](http://www.mysql.com/), [R](http://www.r-project.org/) and [ANNOVAR](http://www.openbioinformatics.org/annovar/) are running on your computer before starting the installation.  
