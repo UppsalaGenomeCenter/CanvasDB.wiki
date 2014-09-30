@@ -26,7 +26,7 @@ database (variable 'ANNOVARpathDB'). This means changing the two lines:
 
 ANNOVARpath <- "/opt/annovar/annotate_variation.pl" 
 and 
-ANNOVARpath <- "/Volumes/Data/tools/annovar/annotate_variation.pl" 
+ANNOVARpathDB <- "/Volumes/Data/tools/annovar/humandb/"
 
 ```
 
