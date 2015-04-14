@@ -71,7 +71,7 @@ Note that this is a substantial amount of data, and the import can take around 1
 You can then check the imported data: 
 
 $ mysql -u 'user' -p
-mysql> USE DATABASE canvasdb_test_annot_hg19;
+mysql> USE canvasdb_test_annot_hg19;
 mysql> SHOW TABLES;
 +------------------------------------+
 | Tables_in_canvasdb_test_annot_hg19 |
