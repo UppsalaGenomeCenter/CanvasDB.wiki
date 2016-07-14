@@ -61,7 +61,7 @@ Quit mysql,
 mysql> exit
 
 ```
-Step 5. Download [hg19 annotation file](https://export.uppmax.uu.se/b2010015/canvasDB/canvasdb_annot_hg19.sql.gz) and load into local database
+Step 5. Download [hg19 annotation file](https://export.uppmax.uu.se/a2015001/canvasDB/canvasdb_annot_hg19.sql.gz) and load into local database
 ```
 $ gunzip canvasdb_annot_hg19.sql.gz
 $ mysql -u 'user' -p canvasdb_test_annot_hg19 < canvasdb_annot_hg19.sql
@@ -167,7 +167,7 @@ mysql> quit
 ```
 ## Populate database with new variant data
 
-Step 1. Download a [test dataset](https://export.uppmax.uu.se/b2010015/canvasDB/testdata_1000G.tar.gz) containing chr21 from the 1000Genomes project 
+Step 1. Download a [test dataset](https://export.uppmax.uu.se/a2015001/canvasDB/testdata_1000G.tar.gz) containing chr21 from the 1000Genomes project 
 ```
 The above link contains SNP and indel data for chr21 from 1092 individuals from 
 the 1000 Genomes Project, formatted in a way the can be imported into CanvasDB.  
@@ -176,7 +176,7 @@ the 1000 Genomes Project, formatted in a way the can be imported into CanvasDB.
 $ tar xzf testdata_1000G.tar.gz
 ```
 
-Step 2. Download [meta data file](https://export.uppmax.uu.se/b2010015/canvasDB/1000g_samples_chr21.txt) for test samples
+Step 2. Download [meta data file](https://export.uppmax.uu.se/a2015001/canvasDB/1000g_samples_chr21.txt) for test samples
 ```
 The annotation file '1000g_samples_chr21.txt' contains meta information about the 
 1000 genomes test data and paths to variant data files. in a way the can be 
@@ -236,4 +236,3 @@ Total time for filtering: 0.931s
 17   1000G_227 chr21|46047920|C|T nonsynonymous chr21 46047920   C   T rs113691502 KRTAP10-9            0 0.86     0.94      1 0.95       0.73  0.06        0          0          0          0          0                                         KRTAP10-9:NM_198690:exon1:c.C832T:p.R278C,
 
 ```
-
